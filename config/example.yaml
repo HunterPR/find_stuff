@@ -1,0 +1,19 @@
+grid_size: [1200, 1200]
+bbox: [-123.5, 44.9, -122.5, 45.7]
+layers:
+  - name: parking_lots
+    path: data/parking.geojson
+    weight: 1.25
+    influence_meters: 400
+  - name: campgrounds
+    path: data/campgrounds.geojson
+    weight: 1.5
+    influence_meters: 600
+  - name: historic_sites
+    path: data/historic.geojson
+    weight: 2.0
+    influence_meters: 300
+  - name: hydrology
+    path: data/waterways.geojson
+    weight: 0.75
+    influence_meters: 500
